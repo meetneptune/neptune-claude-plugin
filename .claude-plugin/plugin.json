@@ -22,5 +22,7 @@
       "type": "http",
       "url": "https://app.meetneptune.com/mcp/public?source=claude"
     }
-  }
+  },
+  "icon": "./.claude-plugin/web-app-manifest-512x512.png",
+  "privacyPolicyUrl": "https://www.meetneptune.com/privacy-policy"
 }
