@@ -1,0 +1,26 @@
+{
+  "name": "neptune-prenup",
+  "displayName": "Neptune Prenup and Postnup Lawyers",
+  "version": "1.0.0",
+  "description": "Check prenup costs and timelines, compare what Neptune couples choose, and find free lawyer consultations.",
+  "author": {
+    "name": "Neptune Life, Inc.",
+    "url": "https://www.meetneptune.com"
+  },
+  "homepage": "https://www.meetneptune.com",
+  "keywords": [
+    "prenup",
+    "prenuptial agreement",
+    "postnup",
+    "postnuptial agreement",
+    "prenup lawyer",
+    "marriage",
+    "finances"
+  ],
+  "mcpServers": {
+    "neptune": {
+      "type": "http",
+      "url": "https://app.meetneptune.com/mcp/public?source=claude"
+    }
+  }
+}
