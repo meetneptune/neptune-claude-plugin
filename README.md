@@ -1,15 +1,26 @@
 # Neptune Prenup and Postnup Lawyers
 
-Planning a prenup or postnup? Neptune helps couples understand the cost, timeline, and what to expect when working with independent lawyers. Explore how Neptune prenup couples typically handle income differences, businesses and equity, homes and down payments, debts, spousal support, and retirement savings. Check whether Neptune works with lawyers in your state and find available times for a free consultation.
+“I saved for the down payment. We’ll both pay the mortgage. How do other couples handle that in a prenup?”
+
+Ask Neptune in Claude to see what couples chose when they wrote their prenups. You can talk through the options together without sharing your salaries, account balances or paperwork.
 
 ## Try asking Claude
 
-- How much does a prenup cost in New York, and what does Neptune's fee include?
-- How do other couples handle stock options or a startup in their prenup?
-- Can I find a free consultation with a prenup lawyer in California?
+- “I get stock options at work. How common is it to keep them separate?”
+- “We’re getting married in six weeks. How long does a prenup take, and would we pay a rush fee?”
+- “Does Neptune’s flat fee cover a lawyer for each of us?”
+- “Can we talk to a prenup lawyer in California next week?”
 
-This plugin connects to Neptune's public, read-only service. You do not need a Neptune account to explore information. Consultation scheduling and account creation take place on Neptune's website, not in Claude. It does not read your private agreements or lawyer-client conversations.
+Already married? Ask what a postnup costs and how the process works.
 
-Neptune's benchmarks describe Neptune prenup couples; they are not representative statistics for all couples. The plugin provides general information, not legal advice. A qualified lawyer can advise you on your circumstances.
+## Talk to a lawyer
 
-[Neptune](https://www.meetneptune.com) · [Neptune in Claude](https://claude.ai/directory/connectors/neptune-prenup-and-postnup-lawyers)
+You can see free consultation times in your state for the next two weeks. Follow the link in Claude to choose a lawyer and confirm your appointment on Neptune. You only need a Neptune account to book.
+
+## What stays private
+
+The plugin cannot open your agreements or read messages between you and your lawyer. To answer a question, it sends Neptune a topic, state or time zone as needed.
+
+The figures describe couples who got a prenup through Neptune. They’re anonymous national statistics. For legal advice about your circumstances, speak with a lawyer.
+
+[Connect in Claude](https://claude.ai/directory/connectors/neptune-prenup-and-postnup-lawyers) · [Neptune](https://www.meetneptune.com)

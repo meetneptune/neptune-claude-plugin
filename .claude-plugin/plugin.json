@@ -1,0 +1,28 @@
+{
+  "name": "neptune-prenup",
+  "displayName": "Neptune Prenup and Postnup Lawyers",
+  "version": "1.0.2",
+  "description": "See how other couples handle home equity, stock options and debt in a prenup. Find a free consultation in your state.",
+  "author": {
+    "name": "Neptune Life, Inc.",
+    "url": "https://www.meetneptune.com"
+  },
+  "homepage": "https://www.meetneptune.com",
+  "keywords": [
+    "prenup",
+    "prenuptial agreement",
+    "postnup",
+    "postnuptial agreement",
+    "prenup lawyer",
+    "marriage",
+    "finances"
+  ],
+  "mcpServers": {
+    "neptune": {
+      "type": "http",
+      "url": "https://app.meetneptune.com/mcp/public?source=claude"
+    }
+  },
+  "icon": "./.claude-plugin/web-app-manifest-512x512.png",
+  "privacyPolicyUrl": "https://www.meetneptune.com/privacy-policy"
+}
