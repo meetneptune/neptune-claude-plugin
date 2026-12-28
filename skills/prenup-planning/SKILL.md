@@ -1,6 +1,6 @@
 ---
 name: prenup-planning
-description: Help couples check prenup and postnup costs, timelines, state coverage and independent representation. Compare how Neptune prenup couples handle equity, debt, homes, differences in income, spousal support and retirement.
+description: See what other couples put in their prenups, from the down payment on a home to stock options and student loans. Check what a prenup or postnup costs and how long it takes.
 ---
 
 # Plan a conversation about a prenup
