@@ -1,6 +1,6 @@
 ---
 name: find-prenup-lawyer
-description: Find a prenup lawyer in a U.S. state, check free consultation times and help the user get to Neptune's booking page when they want to speak to a lawyer.
+description: Find a prenup lawyer in your state. See free consultation times for the next two weeks, then choose a lawyer and book on Neptune.
 ---
 
 # Find a consultation
