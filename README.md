@@ -23,4 +23,4 @@ The plugin cannot open your agreements or read messages between you and your law
 
 The figures describe couples who got a prenup through Neptune. They’re anonymous national statistics. For legal advice about your circumstances, speak with a lawyer.
 
-[Connect in Claude](https://claude.ai/directory/connectors/neptune-prenup-and-postnup-lawyers) · [Neptune](https://www.meetneptune.com) · [Privacy policy](https://www.meetneptune.com/privacy-policy) · [Get help](mailto:hi@meetneptune.com)
+[Connect in Claude](https://claude.ai/directory/connectors/neptune-prenup-and-postnup-lawyers) · [Neptune](https://www.meetneptune.com)
